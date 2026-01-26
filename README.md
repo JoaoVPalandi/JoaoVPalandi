@@ -1,6 +1,6 @@
 # Este sou eu 
 
-Sou o João Plandi, <ins>estudande de DS no SENAI-SP<ins>. Gosto de música.
+Sou o João Palandi, <ins>estudande de DS no SENAI-SP<ins>. Gosto de música.
 
 ## Estou me formando 
 
