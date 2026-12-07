@@ -27,3 +27,28 @@ Sou estudante em formação em Desenvolvimento de Sistemas no **SENAI-SP**, com 
 - **[sonora-player](https://github.com/JoaoVPalandi/sonora-player)** — Reprodutor de música desktop desenvolvido em JavaScript.
 - **[Projeto-arduino-estacionamento-inteligente](https://github.com/JoaoVPalandi/Projeto-arduino-estacionamento-inteligente)** — Sistema de estacionamento inteligente com Arduino Uno R3, sensor HC-SR04 e Python.
 - **[ViagensAPI](https://github.com/JoaoVPalandi/ViagensAPI)** — API REST em Python para gerenciamento de viagens.
+
+## 📊 Estatísticas e Rank no GitHub
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoVPalandi/JoaoVPalandi/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoaoVPalandi/JoaoVPalandi/output/stats.svg" />
+    <img height="175" alt="Estatísticas e Rank do GitHub de João Palandi" src="https://raw.githubusercontent.com/JoaoVPalandi/JoaoVPalandi/output/stats.svg" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoVPalandi/JoaoVPalandi/output/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoaoVPalandi/JoaoVPalandi/output/top-langs.svg" />
+    <img height="175" alt="Linguagens mais usadas por João Palandi" src="https://raw.githubusercontent.com/JoaoVPalandi/JoaoVPalandi/output/top-langs.svg" />
+  </picture>
+</div>
+
+## 🐍 Contribuições
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JoaoVPalandi/JoaoVPalandi/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JoaoVPalandi/JoaoVPalandi/output/github-snake.svg" />
+    <img alt="Animação da cobrinha no gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/JoaoVPalandi/JoaoVPalandi/output/github-snake.svg" />
+  </picture>
+</div>
