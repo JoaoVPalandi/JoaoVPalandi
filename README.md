@@ -1,4 +1,4 @@
-# Olá, eu sou o João Palandi 👋
+# Olá, eu sou o João Palandi 
 
 **Estudante de Desenvolvimento de Sistemas no SENAI-SP**
 
@@ -28,7 +28,7 @@ Sou estudante em formação em Desenvolvimento de Sistemas no **SENAI-SP**, com 
 - **[Projeto-arduino-estacionamento-inteligente](https://github.com/JoaoVPalandi/Projeto-arduino-estacionamento-inteligente)** — Sistema de estacionamento inteligente com Arduino Uno R3, sensor HC-SR04 e Python.
 - **[ViagensAPI](https://github.com/JoaoVPalandi/ViagensAPI)** — API REST em Python para gerenciamento de viagens.
 
-## 📊 Estatísticas e Rank no GitHub
+## Estatísticas e Rank no GitHub
 
 <div align="center">
   <picture>
@@ -43,7 +43,7 @@ Sou estudante em formação em Desenvolvimento de Sistemas no **SENAI-SP**, com 
   </picture>
 </div>
 
-## 🐍 Contribuições
+## Contribuições
 
 <div align="center">
   <picture>
