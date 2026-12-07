@@ -27,9 +27,3 @@ Sou estudante em formação em Desenvolvimento de Sistemas no **SENAI-SP**, com 
 - **[sonora-player](https://github.com/JoaoVPalandi/sonora-player)** — Reprodutor de música desktop desenvolvido em JavaScript.
 - **[Projeto-arduino-estacionamento-inteligente](https://github.com/JoaoVPalandi/Projeto-arduino-estacionamento-inteligente)** — Sistema de estacionamento inteligente com Arduino Uno R3, sensor HC-SR04 e Python.
 - **[ViagensAPI](https://github.com/JoaoVPalandi/ViagensAPI)** — API REST em Python para gerenciamento de viagens.
-
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JoaoVPalandi&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=JoaoVPalandi&theme=dark&hide_border=false)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoVPalandi&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
