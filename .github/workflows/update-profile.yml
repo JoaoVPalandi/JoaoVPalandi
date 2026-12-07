@@ -21,13 +21,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate GitHub contribution snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+      - name: Prepare dist directory
+        run: mkdir -p dist
 
       - name: Generate GitHub stats & rank card (light)
         uses: stats-organization/github-readme-stats-action@v2
@@ -60,6 +55,14 @@ jobs:
           options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&locale=pt-br&theme=github_dark
           path: dist/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate GitHub contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
 
       - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
